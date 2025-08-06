@@ -1,0 +1,29 @@
+📰 NEWS SUMMARY
+==================================================
+Search Query: sports
+Total Results: 5
+
+1. Headline here... - BBC
+   Published: Fri, 01 Aug 2025 12:41:17 GMT
+   Content: - BBC Sport *   Sport *   Sport BBC Sport **More from Sport** Image caption,  How to follow Hungarian Grand Prix on the BBC  Image 3: Formula One cars come through a corner during the 2024 Hungarian G...
+   Source: https://www.bbc.com/sport/formula1/articles/cpqv90j2j3lo
+
+2. Football gossip: Guehi, Sesko, Moyes, Casado, Rodrygo, Cajuste - BBC
+   Published: Mon, 04 Aug 2025 20:38:22 GMT
+   Content: Football gossip: Guehi, Sesko, Moyes, Casado, Rodrygo, Cajuste - BBC Sport BBC Sport Image 1: Marc Guehi on a BBC Sport gossip templateImage source, Getty Images (Sport - in Spanish), external Image 5...
+   Source: https://www.bbc.com/sport/football/articles/c4gq050l5g2o
+
+3. Becky Zerlentes - the first female boxer to die in fight in US - BBC
+   Published: Fri, 01 Aug 2025 05:11:17 GMT
+   Content: Becky Zerlentes - the first female boxer to die in fight in US - BBC Sport *   Sport *   Sport BBC Sport **More from Sport** Becky Zerlentes - the first female boxer to die in fight in US BBC Sport Ze...
+   Source: https://www.bbc.com/sport/boxing/articles/c74nlxn3vm2o
+
+4. Trump set to revive the Presidential Fitness Test while hosting professional athletes at White House - CNN
+   Published: Thu, 31 Jul 2025 09:00:00 GMT
+   Content: President Donald Trump will be joined by professional athletes on Thursday to sign an executive order that will expand on his council on sports, fitness and nutrition, including by reviving the Presid...
+   Source: https://www.cnn.com/2025/07/31/politics/trump-order-presidential-fitness-test-athletes
+
+5. Trump to host professional athletes for new order expanding on presidential sports council - CNN
+   Published: Thu, 31 Jul 2025 09:00:00 GMT
+   Content: Other attendees expected at the Thursday event include Cody Campbell, a former college football player and the head of Texas Tech’s Name, Image and Likeness (NIL) collective who has been a key voice c...
+   Source: https://www.cnn.com/2025/07/31/politics/trump-order-expanding-presidential-sports-council
